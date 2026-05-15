@@ -1,0 +1,17 @@
+langchain
+PyPDF2
+python-dotenv
+streamlit
+faiss-cpu
+langchain-text-splitters
+langchain-community
+langchain-classic
+langchain-core
+langchain-google-genai
+google-generativeai
+requests
+
+langchain-huggingface
+sentence-transformers
+pdfplumber
+python-docx
